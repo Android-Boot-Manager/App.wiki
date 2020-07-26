@@ -12,3 +12,5 @@ Dualbooting is useful
 * boot from a secure external storage (SD card) for special security like
   * ensuring an untampered operating system
   * prevent persistent viruses and tracking software
+
+### [Install](Installation) | [Configure](Configuration)
