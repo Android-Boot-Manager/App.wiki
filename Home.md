@@ -13,4 +13,4 @@ Dualbooting is useful
   * ensuring an untampered operating system
   * prevent persistent viruses and tracking software
 
-### [Install](Installation) | [Configure](Configuration)
+### [Install](Install) | [Configure](Configuration)
