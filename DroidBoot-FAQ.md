@@ -1,1 +1,1 @@
-Missing documentation
+https://www.wiki.abmanager.tech/index.php/FAQ#DroidBoot
